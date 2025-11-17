@@ -1,0 +1,411 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+ul {
+    list-style: none;
+}
+
+
+
+/* @font-face {
+            font-family: 'notosanskr';
+            src: url('//fonts.googleapis.com/earlyaccess/notosanskr.woff');
+} */
+ /* @import url('//fonts.googleapis.com/earlyaccess/notosanskr.css'); */
+body{
+    position: relative;
+     font-family: "Noto Sans KR", sans-serif;
+}
+#main {
+    background: url(../images/ps\ bg\ s.jpg) no-repeat center;
+    height: 910px; 
+  
+    margin-bottom: 520px;
+    
+}
+.header {
+    width: 1320px;
+    margin: 0 auto;
+    height: 40px;
+}
+.box1 {
+    display: flex;
+    float: right;
+    margin: 5px 0;
+}
+.box1 li{
+    font-size: 12px;
+    margin-left: 15px;
+}
+.box1 li img {
+    width: 10px;
+}
+#toTopBtn {
+  display: none; /* 처음에는 숨김 */
+  position: fixed;
+  bottom: 40px;
+  right: 40px;
+  z-index: 99;
+  font-size: 18px;
+  border: 1px solid #1d645e;
+  outline: none;
+  background-color: #ffffff;
+  color:#1d645e;
+  cursor: pointer;
+  padding: 12px 16px;
+  border-radius: 8px;
+  transition: background-color 0.3s, opacity 0.3s;
+}
+
+.headmid {
+    width: 1320px;
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+.headmid p {
+    text-align: center;
+}
+.headmid img {
+    width: 200px;
+}
+.head{
+    width: 900px;
+    margin: 0 auto;
+    margin-bottom: 680px;
+}
+.box2{
+    display: flex;
+    justify-content: space-between;
+}
+.box2 li a{
+    font-size: 18px;
+    font-weight: bold;
+}
+.box2 li a:hover{
+    color: rgb(5, 97, 77);
+}
+#ps{
+    position: absolute;
+    left: 350px;
+    top: 300px;
+}
+#ps> h1 img{
+    width: 300px;
+    margin-bottom: 50px;
+}
+#ps h2{
+    color: white;
+    font-size: 40px;
+    line-height: 48px;
+}
+#section {
+	width: 1320px;
+    margin: 0 auto;
+	padding: 20px 0;
+    position: relative;
+}
+.bg{
+    background-color: white;
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1320px;
+    height: 120px;
+    box-shadow: 8px 8px 15px rgb(165, 165, 165);
+}
+/*tab*/
+#box {
+    width: 1070px;
+    margin: 0 auto;
+	position: relative;
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+#box>li {
+	
+	
+	font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 110px;
+    margin-top: 25px;
+}
+
+.tap {
+	cursor: pointer;
+	display: inline-block;
+}
+
+.tap:hover {
+	color: #000;
+	border-bottom: 3px solid rgb(8, 51, 42);
+}
+
+.opacity {
+	color: #000;
+	border-bottom: 3px solid rgb(5, 97, 77);
+}
+
+#box>li.on>.box1_1 {
+	width: 100%;
+	padding: 20px;
+	box-sizing: border-box;
+}
+
+#box>li>.box1_1 {
+	height: 0;
+	overflow: hidden;
+}
+
+.box1_1 {
+	width: 300px;
+}
+.box3{
+    width: 1320px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.box3 li{
+    width: 300px;
+}
+.box3 li img{
+    border-radius: 25px;
+    width: 300px;
+}
+.box3 li h3{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.box3 li h2{
+    font-size: 22px;
+    margin-top: 10px;
+}
+.box4{
+    width: 1320px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.box4 li{
+    width: 300px;
+}
+.box4 li img{
+    border-radius: 25px;
+    width: 300px;
+}
+.box4 li h3{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.box4 li h2{
+    font-size: 22px;
+    margin-top: 10px;
+}
+.box5{
+    width: 1320px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.box5 li{
+    width: 300px;
+}
+.box5 li img{
+    border-radius: 25px;
+    width: 300px;
+}
+.box5 li h3{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.box5 li h2{
+    font-size: 22px;
+    margin-top: 10px;
+}
+.box6{
+    width: 1320px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+.box6 li{
+    width: 300px;
+}
+.box6 li img{
+    border-radius: 25px;
+    width: 300px;
+}
+.box6 li h3{
+    font-size: 16px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.box6 li h2{
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+
+#middle{
+    background: url(../images/퍼스널\ 진단\ 서비스.jpg) no-repeat center;
+    height: 910px;
+    text-align: center;
+    
+}
+#middle >h1 img{
+    width: 400px;
+}
+#middle h2{
+    color:  rgb(5, 97, 77);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+#middle p{
+    font-size: 16px;
+    margin-bottom: 170px;
+}
+#middle h3  a{
+    padding: 10px 50px;
+    border: 1px solid rgb(5, 97, 77);
+    color: rgb(5, 97, 77);
+    font-size: 16px;
+   background-color: none;
+}
+#middle h3  a:hover{
+    background-color:rgb(5, 97, 77) ;
+    color: white;
+}
+#under{
+    width: 1320px;
+    margin: 0 auto;
+    height: 910px;
+    padding-top: 80px;
+    box-sizing: border-box;
+    text-align: center;
+}
+#under>h1{
+    color: rgb(5, 97, 77);
+    margin-bottom: 80px;
+}
+.box16{
+flex-wrap: wrap;
+   display: flex;
+   justify-content: space-between;
+}
+.box16 li{
+   width: 650px;
+   height: 280px;
+   border: 2px solid rgb(5, 97, 77);
+   border-radius: 50px;
+   padding-top: 20px;
+   box-sizing: border-box;
+   position: relative;
+}
+.box16 li:hover{
+    background-color: rgb(84, 168, 150);
+    color: white;
+}
+.box16 li:hover h2{
+    color: white;
+}
+.box16 >li> img{
+    height: 100px;
+    margin-bottom: 10px;
+    
+}
+
+.box16 li h2{
+    color: rgb(5, 97, 77);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+.box16 li p{
+    font-size: 16px;
+}
+.zz img{
+    z-index: 0;
+    height: 100px;
+    position: absolute;
+    left: 268px;
+    top: 20px;
+    display: none;
+}
+.z:hover .zz {
+    display: block;
+}
+.box16 li:nth-child(1) h2{
+    margin-bottom: 25px;
+}
+.box16 li:nth-child(3) h2{
+    margin-bottom: 25px;
+}
+.box16 li:nth-child(4) h2{
+    margin-bottom: 25px;
+}
+.box16 li:nth-child(1){
+    margin-bottom: 20px;
+}
+.box16 li:nth-child(2){
+    margin-bottom: 20px;
+}
+#footer{
+        height: 350px;
+        background-color: black;
+        color: white;
+        padding-top: 40px;
+        box-sizing: border-box;
+    }   
+    .foot{
+       width: 1320px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+    }
+    .le h1 img{
+        width: 150px;
+        margin-bottom: 10px;
+    }
+    .three{
+        display: flex;
+        width: 280px;
+        justify-content: space-between;
+    }
+    .three li b{
+        font-size: 12px;
+    }
+    .three li a{
+        font-size: 10px;
+        margin-bottom: 5px;
+    }
+    .ri p{
+        font-size: 10px;
+        text-align: right;
+        line-height: 22px;
+    }
+    .ri b{
+        font-size: 12px;
+    }
+    .box15{
+        display: flex;
+        float: right;
+    }
+    .box15 h1 img{
+        height: 25px;
+    }
+    .box15 h2 img{
+        height: 25px;
+        margin-top: 13px;
+        margin-left: 15px;
+    }
+
